@@ -13,3 +13,4 @@ Create a build directory outside the source code repo, run
 cmake /path/to/hana_repo .
 make -j8
 ```
+

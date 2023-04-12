@@ -62,7 +62,7 @@ Extract the useful information from FASTA and BAM files. We expected it to gener
 
  - `.hmr_nodes` describes the contig length and restriction sites count.
  - `.hmr_reads` describes the necessary reads information (contig id, position, paired contig id, paired position).
- - `.hmr_allele_table` describes the allele table contigs if allele is provided.
+ - `.hmr_allele_table` describes the allele table contigs indices if allele table is provided.
 
 ```
 usage: hana_extract [-h] -f FASTA -a ALLELE -m MAPPING 1, MAPPING 2... -o OUTPUT -e ENZYME -t THREADS -r ENZYME_RANGE -q MAPQ --search-buffer SEARCH_BUF_SIZE --mapping-buffer MAP_BUF_SIZE --no-flag --no-range
