@@ -22,10 +22,10 @@ To scaffold a 12 chromosomes diploid genome contigs from Hi-C libraries using Mb
 
 ```
 from hana_scaffold.pipeline import DiploidPipeline
-pipeline = DiploidPipeline(contig_path='contigs.fasta',
-                           lib_files=[('forward.fastq.gz', 'reverse.fastq.gz')],
-                           enzyme='MboI', output_dir='any_output_directory',
-                           groups=12)
-pipeline()
+pipeline = DiploidPipeline(threads=16)
+pipeline(contig_path='contigs.fasta',
+         lib_files=[('forward.fastq.gz', 'reverse.fastq.gz')],
+         enzyme='MboI', output_dir='any_output_directory',
+         groups=12)
 ```
 
