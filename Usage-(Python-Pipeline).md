@@ -8,7 +8,7 @@ You have to install the `hana_scaffold` package from PyPI or source code. To che
 import hana_scaffold
 ```
 
-If the package is not installed, please check [Compile & Install](Compile-&-Install) section.
+If the package is not installed, please check [Python Package section of Compile & Install](Compile-&-Install#python-package).
 
 # Quick Start Guide
 
