@@ -4,7 +4,7 @@ HANA provides a Python library to call the HANA binaries, which allows to run th
 
 You have to install the `hana_scaffold` package from PyPI or source code. To check whether you have installed the package, just launch the Python interpreter and run
 
-```
+```python
 import hana_scaffold
 ```
 
@@ -14,13 +14,13 @@ If the package is not installed, please check [Python Package section of Compile
 
 Please make sure HANA standard binaries can be called from terminal (i.e. HANA standard modules can be found from PATH of system environment). If you cannot installed HANA to such a place, you can add the path that contains all the HANA standard module binaries by
 
-```
+```python
 hana_scaffold.add_search_path(r'/path/to/HANA/standard/module/binaries/')
 ```
 
 To scaffold a 12 chromosomes diploid genome contigs from Hi-C libraries using MboI restriction enzyme:
 
-```
+```python
 from hana_scaffold.pipeline import DiploidPipeline
 pipeline = DiploidPipeline(threads=16)
 pipeline(contig_path='contigs.fasta',
