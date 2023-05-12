@@ -51,8 +51,4 @@ To change the parameters of the standard pipelines (e.g. change the random seed 
 
 ```python
 pipeline = DiploidPipeline(threads=16, ea_seed=870806)
-pipeline(contig_path='contigs.fasta',
-         mapping_files=['sample.bwa_mem.bam'],
-         enzyme='AGTCCT', output_dir='any_output_directory',
-         groups=12)
 ```
