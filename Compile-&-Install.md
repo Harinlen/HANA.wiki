@@ -16,7 +16,7 @@ You could only use the binaries of HANA. We suggest to use the Python wrapper pa
 ### Automated
 
 To compile and install HANA binaries, it can be simply run
-```
+```bash
 python hana_install.py -i /path/to/bin
 ```
 
@@ -24,7 +24,7 @@ python hana_install.py -i /path/to/bin
 
 Prepare a directory for CMake (the automated script is `cmake_build` directory under the repo dir), `cd` to that directory, then run
 
-```
+```bash
 cmake /path/to/repo
 ```
 
@@ -35,7 +35,7 @@ It should generate a series directory under the build directory, the `extract`, 
 ### From Python Package Index (PyPI)
 
 The Python pipeline supported library can be directly installed from PyPI by
-```
+```bash
 pip install hana_scaffold
 ```
 
@@ -47,7 +47,7 @@ The Python package distributed within the repo is guaranteed to be worked with t
 
 `cd` to the `pip_package` directory and run
 
-```
+```bash
 pip install .
 ```
 
