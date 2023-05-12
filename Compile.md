@@ -50,3 +50,9 @@ The Python package distributed within the repo is guaranteed to be worked with t
 ```
 pip install .
 ```
+
+You might have to uninstall the previous version of the package to install the new version. You can uninstall the older package by
+
+```
+pip uninstall hana_scaffold
+```
