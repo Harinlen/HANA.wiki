@@ -29,7 +29,7 @@ pipeline(contig_path='contigs.fasta',
          groups=12)
 ```
 
-To specify enzyme using base pairs directly (For example "GATC"), just change the last line into:
+To specify enzyme using base pairs directly (For example "GATC"), just modify the `enzyme` parameter:
 
 ```python
 pipeline(contig_path='contigs.fasta',
@@ -38,7 +38,7 @@ pipeline(contig_path='contigs.fasta',
          groups=12)
 ```
 
-To scaffold from a mapped `.bam` file:
+To scaffold from a mapped `.bam` file, please use `mapping_files` instead of `lib_files`:
 
 ```python
 pipeline(contig_path='contigs.fasta',
@@ -47,7 +47,7 @@ pipeline(contig_path='contigs.fasta',
          groups=12)
 ```
 
-To change the parameters of the standard pipelines (e.g. change the random seed using for ordering to `870806`)
+To change the parameters of the standard pipelines (e.g. change the random seed using for ordering to `870806`):
 
 ```python
 pipeline = DiploidPipeline(threads=16, ea_seed=870806)
