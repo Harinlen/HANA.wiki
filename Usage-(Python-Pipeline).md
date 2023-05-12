@@ -52,3 +52,11 @@ To change the parameters of the standard pipelines (e.g. change the random seed 
 ```python
 pipeline = DiploidPipeline(threads=16, ea_seed=870806)
 ```
+
+# HANA Module wrapper
+
+TBD
+
+# HANA Pipeline
+
+TBD
