@@ -12,4 +12,20 @@ If the package is not installed, please check [Python Package section of Compile
 
 # Quick Start Guide
 
-You have to make sure when you called the HANA standard binaries you 
+Please make sure HANA standard binaries can be called from terminal (i.e. HANA standard modules can be found from PATH of system environment). If you cannot installed HANA to such a place, you can add the path that contains all the HANA standard module binaries by
+
+```
+hana_scaffold.add_search_path(r'/path/to/HANA/standard/module/binaries/')
+```
+
+To scaffold a 12 chromosomes diploid genome contigs from Hi-C libraries using MboI restriction enzyme:
+
+```
+from hana_scaffold.pipeline import DiploidPipeline
+pipeline = DiploidPipeline(contig_path='contigs.fasta',
+                           lib_files=[('forward.fastq.gz', 'reverse.fastq.gz')],
+                           enzyme='MboI', output_dir='any_output_directory',
+                           groups=12)
+pipeline()
+```
+
