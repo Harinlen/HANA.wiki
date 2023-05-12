@@ -29,3 +29,20 @@ pipeline(contig_path='contigs.fasta',
          groups=12)
 ```
 
+To use a customized "AGTCCT" enzyme, just change the last line into:
+
+```python
+pipeline(contig_path='contigs.fasta',
+         lib_files=[('forward.fastq.gz', 'reverse.fastq.gz')],
+         enzyme='AGTCCT', output_dir='any_output_directory',
+         groups=12)
+```
+
+To scaffold from a mapped `.bam` file:
+
+```python
+pipeline(contig_path='contigs.fasta',
+         mapping_files=['sample.bwa_mem.bam'],
+         enzyme='AGTCCT', output_dir='any_output_directory',
+         groups=12)
+```
