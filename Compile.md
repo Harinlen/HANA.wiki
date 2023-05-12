@@ -9,6 +9,8 @@ You have to install the following tools to compile HANA.
 
 # Build and Installation
 
+You could only use the binaries of HANA. We suggest to use the Python wrapper package for better scalability and reproducibility.
+
 ## HANA Binaries
 
 ### Automated
