@@ -29,12 +29,12 @@ pipeline(contig_path='contigs.fasta',
          groups=12)
 ```
 
-To use a customized "AGTCCT" enzyme, just change the last line into:
+To specify enzyme using base pairs directly (For example "GATC"), just change the last line into:
 
 ```python
 pipeline(contig_path='contigs.fasta',
          lib_files=[('forward.fastq.gz', 'reverse.fastq.gz')],
-         enzyme='AGTCCT', output_dir='any_output_directory',
+         enzyme='GATC', output_dir='any_output_directory',
          groups=12)
 ```
 
